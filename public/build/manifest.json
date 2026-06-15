@@ -1,0 +1,18 @@
+{
+  "resources/js/assets/logo_no-bg.png": {
+    "file": "assets/logo_no-bg-2FGwerCL.png",
+    "src": "resources/js/assets/logo_no-bg.png"
+  },
+  "resources/js/main.tsx": {
+    "file": "assets/main-BF23YtQf.js",
+    "name": "main",
+    "src": "resources/js/main.tsx",
+    "isEntry": true,
+    "css": [
+      "assets/main-Bf4bJ6eu.css"
+    ],
+    "assets": [
+      "assets/logo_no-bg-2FGwerCL.png"
+    ]
+  }
+}
